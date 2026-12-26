@@ -29,6 +29,17 @@ node skills/opentoken/scripts/review.mjs "$screens/time-one.png" "$screens/time-
 
 The [review command](skills/opentoken/scripts/review.mjs) and [link format](skills/opentoken/scripts/review-links.mjs) come from [OpenToken Compare](https://github.com/monterey-ai-labs/opentoken-compare/tree/f70be757525f82c9e6f179358395ca71f29b73a9) with a local module path and a pointer to the offline tool for private files. A public pull request URL in place of the pair makes one anonymous read from GitHub. The command never uploads a screenshot, votes or comments. Keep private files in an [offline comparison](https://opentoken2.vercel.app/pair).
 
+## Compare two versions of a function
+
+Try “Use OpenToken to ask which of these two public GitHub snippets is easier to follow. Give me the link.” In a browser, [try the sorting example](https://opentoken2.vercel.app/code#sort) or [choose two files](https://opentoken2.vercel.app/code#new).
+
+```sh
+runs=https://github.com/monterey-ai-labs/opentoken-compare/blob/6d4b7df66819dcade4677854b4633b7283105a4b/runs
+node skills/opentoken/scripts/code.mjs "$runs/sort-one.html#L223-L246" "$runs/sort-edit.html#L105-L123" --question clear --url
+```
+
+This [command](skills/opentoken/scripts/code.mjs) works offline. It includes the public GitHub URLs and selected lines in the link. Opening it loads the files as text directly from GitHub. To collect votes in one place, send everyone the same link. For a workflow summary, see [OpenToken Compare](https://github.com/monterey-ai-labs/opentoken-compare#compare-two-code-snippets).
+
 ## Invite someone to help
 
 Give the skill a public GitHub issue and ask for a test link. A contributor can open the task in their own coding app and review a local change. To invite broader contributions, use the repository URL. This example prints a link and leaves the repository alone.
