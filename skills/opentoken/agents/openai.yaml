@@ -1,4 +1,4 @@
 interface:
   display_name: "OpenToken"
-  short_description: "Design a building or test an open source change"
+  short_description: "Build a remix, invite contributors or test two designs"
   default_prompt: "Use $opentoken to make and test a small change to an OpenToken project for my review."
