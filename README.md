@@ -31,6 +31,8 @@ The [review command](skills/opentoken/scripts/review.mjs) and [link format](skil
 
 ## Compare two versions of a function
 
+[Compare a pull request](https://opentoken2.vercel.app/code#pr) or [try the Tiny Golf change](https://opentoken2.vercel.app/code#pr=monterey-ai-labs/tiny-golf/3). Select **Find changes**, choose a section with added and removed lines and select **Make voting link**. You get a blind comparison pinned to the original and proposed commits. Share the same link with everyone voting.
+
 Try “Use OpenToken to ask which of these two public GitHub snippets is easier to follow. Give me the link.” In a browser, [try the sorting example](https://opentoken2.vercel.app/code#sort) or [choose two files](https://opentoken2.vercel.app/code#new).
 
 ```sh
